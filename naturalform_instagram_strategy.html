@@ -1,0 +1,1681 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NaturalForm Fitness — Stratégie Instagram 2026</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800;900&family=Open+Sans:wght@300;400;600&display=swap');
+
+    :root {
+      --black: #0a0a0a;
+      --dark: #111111;
+      --dark2: #1a1a1a;
+      --yellow: #F5C518;
+      --yellow-dark: #d4a800;
+      --yellow-light: #ffe066;
+      --white: #ffffff;
+      --gray: #888888;
+      --gray-light: #cccccc;
+      --gray-bg: #f5f5f5;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background: var(--white);
+      color: var(--dark);
+      line-height: 1.7;
+    }
+
+    /* ===== COVER ===== */
+    .cover {
+      background: var(--black);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 60px 40px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cover::before {
+      content: '';
+      position: absolute;
+      top: -200px; left: -200px;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(245,197,24,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .cover::after {
+      content: '';
+      position: absolute;
+      bottom: -200px; right: -200px;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(245,197,24,0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .cover-badge {
+      background: var(--yellow);
+      color: var(--black);
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 11px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      padding: 8px 20px;
+      border-radius: 2px;
+      margin-bottom: 40px;
+    }
+
+    .cover-logo {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 52px;
+      font-weight: 900;
+      color: var(--white);
+      letter-spacing: -1px;
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .cover-logo span {
+      color: var(--yellow);
+    }
+
+    .cover-tagline {
+      font-family: 'Open Sans', sans-serif;
+      font-size: 13px;
+      color: var(--gray);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 60px;
+    }
+
+    .cover-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 42px;
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.15;
+      max-width: 700px;
+      margin-bottom: 24px;
+    }
+
+    .cover-title em {
+      color: var(--yellow);
+      font-style: normal;
+    }
+
+    .cover-subtitle {
+      font-size: 16px;
+      color: var(--gray-light);
+      max-width: 560px;
+      margin-bottom: 60px;
+      font-weight: 300;
+    }
+
+    .cover-meta {
+      display: flex;
+      gap: 40px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .cover-meta-item {
+      text-align: center;
+    }
+
+    .cover-meta-item .num {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 32px;
+      font-weight: 900;
+      color: var(--yellow);
+      display: block;
+    }
+
+    .cover-meta-item .label {
+      font-size: 11px;
+      color: var(--gray);
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+    }
+
+    .cover-divider {
+      width: 1px;
+      height: 50px;
+      background: rgba(255,255,255,0.15);
+      align-self: center;
+    }
+
+    /* ===== SECTIONS ===== */
+    .section {
+      padding: 80px 60px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .section-dark {
+      background: var(--dark);
+      max-width: 100%;
+      padding: 80px 0;
+    }
+
+    .section-dark .section-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 60px;
+    }
+
+    .section-yellow {
+      background: var(--yellow);
+      max-width: 100%;
+      padding: 60px 0;
+    }
+
+    .section-yellow .section-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 60px;
+    }
+
+    .section-gray {
+      background: var(--gray-bg);
+      max-width: 100%;
+      padding: 80px 0;
+    }
+
+    .section-gray .section-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 60px;
+    }
+
+    /* ===== SECTION HEADER ===== */
+    .section-number {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--yellow);
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .section-number-dark {
+      color: var(--black);
+    }
+
+    .section-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 36px;
+      font-weight: 800;
+      color: var(--dark);
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .section-title-white {
+      color: var(--white);
+    }
+
+    .section-title-black {
+      color: var(--black);
+    }
+
+    .section-desc {
+      font-size: 16px;
+      color: var(--gray);
+      max-width: 680px;
+      margin-bottom: 48px;
+      font-weight: 300;
+    }
+
+    .section-desc-white {
+      color: rgba(255,255,255,0.7);
+    }
+
+    .section-desc-black {
+      color: rgba(0,0,0,0.65);
+    }
+
+    .divider-yellow {
+      width: 60px;
+      height: 4px;
+      background: var(--yellow);
+      margin-bottom: 32px;
+      border-radius: 2px;
+    }
+
+    .divider-black {
+      width: 60px;
+      height: 4px;
+      background: var(--black);
+      margin-bottom: 32px;
+      border-radius: 2px;
+    }
+
+    /* ===== STAT CARDS ===== */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 20px;
+      margin-bottom: 48px;
+    }
+
+    .stat-card {
+      background: var(--dark2);
+      border: 1px solid rgba(245,197,24,0.15);
+      border-radius: 8px;
+      padding: 28px 20px;
+      text-align: center;
+    }
+
+    .stat-card .stat-num {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 36px;
+      font-weight: 900;
+      color: var(--yellow);
+      display: block;
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .stat-card .stat-label {
+      font-size: 11px;
+      color: var(--gray);
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+    }
+
+    /* ===== TWO COLUMNS ===== */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      margin-bottom: 48px;
+    }
+
+    .col-card {
+      border-radius: 10px;
+      padding: 36px;
+    }
+
+    .col-card-green {
+      background: #0d1f0d;
+      border: 1px solid rgba(80,200,80,0.2);
+    }
+
+    .col-card-red {
+      background: #1f0d0d;
+      border: 1px solid rgba(200,80,80,0.2);
+    }
+
+    .col-card-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .col-card-title.green { color: #6ddc6d; }
+    .col-card-title.red { color: #e07070; }
+
+    .col-card ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .col-card ul li {
+      color: rgba(255,255,255,0.8);
+      font-size: 14px;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      padding-left: 20px;
+      position: relative;
+    }
+
+    .col-card ul li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--yellow);
+      font-size: 12px;
+    }
+
+    .col-card ul li:last-child { border-bottom: none; }
+
+    /* ===== INSIGHT BOX ===== */
+    .insight-box {
+      background: var(--yellow);
+      border-radius: 10px;
+      padding: 36px 40px;
+      display: flex;
+      align-items: flex-start;
+      gap: 24px;
+      margin-bottom: 48px;
+    }
+
+    .insight-icon {
+      font-size: 40px;
+      flex-shrink: 0;
+      margin-top: -4px;
+    }
+
+    .insight-box h3 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--black);
+      margin-bottom: 8px;
+    }
+
+    .insight-box p {
+      font-size: 15px;
+      color: rgba(0,0,0,0.75);
+      line-height: 1.6;
+    }
+
+    /* ===== TREND TABLE ===== */
+    .trend-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 48px;
+      font-size: 14px;
+    }
+
+    .trend-table thead tr {
+      background: var(--yellow);
+    }
+
+    .trend-table thead th {
+      padding: 14px 18px;
+      text-align: left;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--black);
+    }
+
+    .trend-table tbody tr {
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .trend-table tbody tr:nth-child(even) {
+      background: rgba(255,255,255,0.03);
+    }
+
+    .trend-table tbody td {
+      padding: 16px 18px;
+      color: rgba(255,255,255,0.85);
+      vertical-align: top;
+    }
+
+    .trend-table tbody td:first-child {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      color: var(--yellow);
+      white-space: nowrap;
+    }
+
+    /* ===== PILLAR CARDS ===== */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-bottom: 60px;
+    }
+
+    .pillar-card {
+      background: var(--dark2);
+      border-top: 4px solid var(--yellow);
+      border-radius: 8px;
+      padding: 32px 28px;
+    }
+
+    .pillar-num {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 48px;
+      font-weight: 900;
+      color: rgba(245,197,24,0.15);
+      line-height: 1;
+      margin-bottom: 12px;
+    }
+
+    .pillar-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .pillar-desc {
+      font-size: 13px;
+      color: var(--gray);
+      line-height: 1.6;
+    }
+
+    /* ===== IDEA CARDS ===== */
+    .ideas-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      margin-bottom: 48px;
+    }
+
+    .idea-card {
+      background: var(--white);
+      border: 1px solid #e8e8e8;
+      border-radius: 10px;
+      padding: 28px;
+      transition: box-shadow 0.2s;
+    }
+
+    .idea-card:hover {
+      box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+    }
+
+    .idea-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+
+    .idea-num {
+      background: var(--yellow);
+      color: var(--black);
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 13px;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .idea-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--dark);
+      line-height: 1.3;
+    }
+
+    .idea-tag {
+      display: inline-block;
+      background: #f0f0f0;
+      color: var(--gray);
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 20px;
+      margin-bottom: 10px;
+    }
+
+    .idea-tag.reel { background: #fff0d0; color: #a07000; }
+    .idea-tag.carousel { background: #e8f0ff; color: #3060c0; }
+    .idea-tag.stories { background: #f0ffe8; color: #307030; }
+    .idea-tag.viral { background: #ffe8f0; color: #c03060; }
+
+    .idea-desc {
+      font-size: 13px;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    /* ===== IDEA CARDS DARK ===== */
+    .ideas-grid-dark .idea-card {
+      background: var(--dark2);
+      border-color: rgba(255,255,255,0.08);
+    }
+
+    .ideas-grid-dark .idea-title { color: var(--white); }
+    .ideas-grid-dark .idea-desc { color: rgba(255,255,255,0.6); }
+    .ideas-grid-dark .idea-tag { background: rgba(255,255,255,0.08); color: var(--gray); }
+    .ideas-grid-dark .idea-tag.reel { background: rgba(245,197,24,0.15); color: var(--yellow); }
+    .ideas-grid-dark .idea-tag.viral { background: rgba(255,100,100,0.1); color: #ff8888; }
+
+    /* ===== CLASS TABLE ===== */
+    .class-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      margin-bottom: 48px;
+    }
+
+    .class-table thead tr {
+      background: var(--black);
+    }
+
+    .class-table thead th {
+      padding: 14px 16px;
+      text-align: left;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 10px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--yellow);
+    }
+
+    .class-table tbody tr {
+      border-bottom: 1px solid #e8e8e8;
+    }
+
+    .class-table tbody tr:nth-child(even) {
+      background: #fafafa;
+    }
+
+    .class-table tbody td {
+      padding: 14px 16px;
+      vertical-align: top;
+      color: var(--dark);
+    }
+
+    .class-table tbody td:first-child {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      color: var(--black);
+    }
+
+    .class-table tbody td:last-child {
+      color: var(--gray);
+      font-size: 12px;
+    }
+
+    /* ===== FREQUENCY TABLE ===== */
+    .freq-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+      margin-bottom: 48px;
+    }
+
+    .freq-card {
+      background: var(--dark2);
+      border-radius: 10px;
+      padding: 24px 16px;
+      text-align: center;
+    }
+
+    .freq-format {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 12px;
+    }
+
+    .freq-num {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--yellow);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .freq-period {
+      font-size: 11px;
+      color: var(--gray);
+      margin-bottom: 12px;
+    }
+
+    .freq-goal {
+      font-size: 11px;
+      color: rgba(255,255,255,0.5);
+      line-height: 1.4;
+    }
+
+    /* ===== WEEK PLAN ===== */
+    .week-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      margin-bottom: 48px;
+    }
+
+    .week-card {
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .week-header {
+      background: var(--yellow);
+      padding: 16px 20px;
+    }
+
+    .week-header h4 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--black);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .week-header span {
+      font-size: 11px;
+      color: rgba(0,0,0,0.6);
+    }
+
+    .week-body {
+      background: var(--dark2);
+      padding: 20px;
+    }
+
+    .week-body ul {
+      list-style: none;
+    }
+
+    .week-body ul li {
+      font-size: 13px;
+      color: rgba(255,255,255,0.75);
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      padding-left: 16px;
+      position: relative;
+    }
+
+    .week-body ul li::before {
+      content: '▸';
+      position: absolute;
+      left: 0;
+      color: var(--yellow);
+      font-size: 10px;
+      top: 10px;
+    }
+
+    .week-body ul li:last-child { border-bottom: none; }
+
+    /* ===== AUDIO SECTION ===== */
+    .audio-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 48px;
+    }
+
+    .audio-card {
+      background: var(--white);
+      border: 1px solid #e8e8e8;
+      border-radius: 10px;
+      padding: 20px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .audio-icon {
+      width: 44px;
+      height: 44px;
+      background: var(--yellow);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+
+    .audio-info h4 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: 4px;
+    }
+
+    .audio-info p {
+      font-size: 12px;
+      color: var(--gray);
+      line-height: 1.4;
+    }
+
+    /* ===== QUOTE ===== */
+    .quote-block {
+      border-left: 5px solid var(--yellow);
+      padding: 24px 32px;
+      background: rgba(245,197,24,0.06);
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 48px;
+    }
+
+    .quote-block p {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--dark);
+      line-height: 1.5;
+      font-style: italic;
+    }
+
+    .quote-block span {
+      display: block;
+      font-size: 12px;
+      color: var(--gray);
+      margin-top: 12px;
+      font-style: normal;
+      font-family: 'Open Sans', sans-serif;
+    }
+
+    /* ===== CONCLUSION ===== */
+    .conclusion-box {
+      background: var(--black);
+      border-radius: 12px;
+      padding: 48px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .conclusion-box::before {
+      content: '';
+      position: absolute;
+      top: -100px; left: 50%;
+      transform: translateX(-50%);
+      width: 400px; height: 400px;
+      background: radial-gradient(circle, rgba(245,197,24,0.1) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .conclusion-box h2 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 32px;
+      font-weight: 900;
+      color: var(--white);
+      margin-bottom: 20px;
+    }
+
+    .conclusion-box h2 span { color: var(--yellow); }
+
+    .conclusion-box p {
+      font-size: 16px;
+      color: rgba(255,255,255,0.7);
+      max-width: 680px;
+      margin: 0 auto 32px;
+      line-height: 1.7;
+    }
+
+    .conclusion-tag {
+      display: inline-block;
+      background: var(--yellow);
+      color: var(--black);
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 12px 32px;
+      border-radius: 4px;
+      letter-spacing: 1px;
+    }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      background: var(--dark);
+      padding: 40px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer-brand {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 20px;
+      font-weight: 900;
+      color: var(--white);
+    }
+
+    .footer-brand span { color: var(--yellow); }
+
+    .footer-info {
+      font-size: 12px;
+      color: var(--gray);
+      text-align: right;
+    }
+
+    /* ===== REFS ===== */
+    .refs-section {
+      background: #f9f9f9;
+      padding: 40px 60px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .refs-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gray);
+      margin-bottom: 20px;
+    }
+
+    .refs-list {
+      list-style: none;
+    }
+
+    .refs-list li {
+      font-size: 12px;
+      color: var(--gray);
+      padding: 6px 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    .refs-list li:last-child { border-bottom: none; }
+
+    .refs-list a {
+      color: var(--yellow-dark);
+      text-decoration: none;
+    }
+
+    /* ===== PAGE BREAK ===== */
+    .page-break {
+      height: 1px;
+      background: rgba(0,0,0,0.08);
+      margin: 0;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 768px) {
+      .section { padding: 60px 24px; }
+      .section-dark .section-inner,
+      .section-yellow .section-inner,
+      .section-gray .section-inner { padding: 0 24px; }
+      .cover { padding: 60px 24px; }
+      .cover-title { font-size: 28px; }
+      .cover-logo { font-size: 36px; }
+      .two-col { grid-template-columns: 1fr; }
+      .pillars-grid { grid-template-columns: 1fr; }
+      .ideas-grid { grid-template-columns: 1fr; }
+      .freq-grid { grid-template-columns: repeat(2, 1fr); }
+      .week-grid { grid-template-columns: 1fr 1fr; }
+      .audio-grid { grid-template-columns: 1fr; }
+      .footer { flex-direction: column; text-align: center; }
+      .footer-info { text-align: center; }
+    }
+
+    @media print {
+      .cover { min-height: auto; padding: 60px 40px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===== COVER ===== -->
+<div class="cover">
+  <div class="cover-badge">Rapport Stratégique · Mars 2026</div>
+  <div class="cover-logo">Natural<span>Form'</span></div>
+  <div class="cover-tagline">Votre allié sport et bien-être · Horbourg-Wihr, Alsace</div>
+  <div class="cover-title">
+    Stratégie Instagram 2026 :<br>
+    <em>Analyse, Insights &amp; Idées Créatives</em>
+  </div>
+  <div class="cover-subtitle">
+    Un diagnostic complet du profil @naturalformfitness, les tendances fitness qui dominent en 2026 et 22+ idées de Reels, vidéos et contenus viraux adaptés à votre public français.
+  </div>
+  <div class="cover-meta">
+    <div class="cover-meta-item">
+      <span class="num">22+</span>
+      <span class="label">Idées créatives</span>
+    </div>
+    <div class="cover-divider"></div>
+    <div class="cover-meta-item">
+      <span class="num">3</span>
+      <span class="label">Piliers stratégiques</span>
+    </div>
+    <div class="cover-divider"></div>
+    <div class="cover-meta-item">
+      <span class="num">12</span>
+      <span class="label">Cours ciblés</span>
+    </div>
+    <div class="cover-divider"></div>
+    <div class="cover-meta-item">
+      <span class="num">4</span>
+      <span class="label">Semaines de plan</span>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SECTION 1: DIAGNOSTIC ===== -->
+<div class="section-dark">
+  <div class="section-inner">
+    <span class="section-number">01 — Diagnostic</span>
+    <h2 class="section-title section-title-white">État actuel du profil Instagram</h2>
+    <div class="divider-yellow"></div>
+    <p class="section-desc section-desc-white">
+      Une analyse détaillée du profil @naturalformfitness révèle une base solide avec un potentiel de croissance considérable, encore largement inexploité.
+    </p>
+
+    <!-- Stats -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <span class="stat-num">605</span>
+        <span class="stat-label">Abonnés</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">322</span>
+        <span class="stat-label">Publications</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">~12</span>
+        <span class="stat-label">Reels publiés</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">5</span>
+        <span class="stat-label">Highlights actifs</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">5.4k</span>
+        <span class="stat-label">Vues du meilleur Reel</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">15+</span>
+        <span class="stat-label">Cours collectifs</span>
+      </div>
+    </div>
+
+    <!-- Insight Box -->
+    <div class="insight-box">
+      <div class="insight-icon">💡</div>
+      <div>
+        <h3>L'insight le plus important du profil</h3>
+        <p>Le Reel le plus vu du profil (5.411 vues) est une vidéo de drone montrant les travaux de rénovation du parking. Ce résultat est révélateur : le public répond beaucoup mieux au contenu authentique et aux coulisses qu'aux posts promotionnels ou aux photos d'équipements. <strong>L'authenticité est votre meilleur atout.</strong></p>
+      </div>
+    </div>
+
+    <!-- Two columns -->
+    <div class="two-col">
+      <div class="col-card col-card-green">
+        <div class="col-card-title green">✓ Points Forts</div>
+        <ul>
+          <li>Identité visuelle forte et cohérente (noir, jaune, blanc)</li>
+          <li>Partenariat Les Mills — programmes reconnus mondialement</li>
+          <li>Offre de cours très diversifiée (15+ activités)</li>
+          <li>Équipements TechnoGym — marque de référence premium</li>
+          <li>Espace détente, sauna et cabine infrarouge — différenciants rares</li>
+          <li>Slogan clair : "Votre allié sport et bien-être"</li>
+          <li>5 Highlights organisés sur le profil</li>
+        </ul>
+      </div>
+      <div class="col-card col-card-red">
+        <div class="col-card-title red">✗ Axes d'Amélioration</div>
+        <ul>
+          <li>Taux d'engagement très faible sur les posts statiques</li>
+          <li>Reels drastiquement sous-utilisés (seulement ~4% des posts)</li>
+          <li>Absence quasi-totale de coachs et membres dans le contenu</li>
+          <li>Pas de séries thématiques ni de stratégie de contenu définie</li>
+          <li>Aucun usage systématique d'audios en tendance</li>
+          <li>Fréquence de publication de vidéos irrégulière</li>
+          <li>L'espace détente et la sauna ne sont jamais montrés</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SECTION 2: TENDANCES ===== -->
+<div class="section">
+  <span class="section-number">02 — Contexte Marché</span>
+  <h2 class="section-title">Ce qui fonctionne dans le fitness en 2026</h2>
+  <div class="divider-yellow"></div>
+  <p class="section-desc">
+    La recherche de marché pour 2026 pointe vers une évolution claire : les salles de sport qui réussissent ne vendent plus seulement l'accès à des équipements, mais une <strong>communauté, un bien-être et des résultats</strong>.
+  </p>
+
+  <div class="quote-block">
+    <p>"Les membres rejoignent pour la santé, mais restent pour la connexion."</p>
+    <span>— Les Mills Global Fitness Report 2026 · 73% des membres affirment que la communauté est cruciale pour leur motivation</span>
+  </div>
+
+  <table class="trend-table" style="background: var(--dark); border-radius: 10px; overflow: hidden;">
+    <thead>
+      <tr>
+        <th>Tendance 2026</th>
+        <th>Ce que ça signifie</th>
+        <th>Opportunité pour NaturalForm</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Communauté = Nouvelle Monnaie</td>
+        <td>Le contenu qui met en avant les histoires réelles et le sentiment d'appartenance est le plus efficace.</td>
+        <td>Montrer l'énergie des cours collectifs, les coachs et les réussites des membres.</td>
+      </tr>
+      <tr>
+        <td>Authenticité &gt; Perfection</td>
+        <td>Les coulisses et les moments genuins génèrent plus de confiance que le contenu trop poli.</td>
+        <td>Le succès du Reel de construction confirme cette tendance. Créer plus de ce type de contenu.</td>
+      </tr>
+      <tr>
+        <td>Bien-Être Holistique (JOMO)</td>
+        <td>L'approche "no pain, no gain" est dépassée. Focus sur la mobilité, la récupération et la santé mentale.</td>
+        <td>L'Espace Détente, le sauna et les cours de Flexibilité/Mobilité sont des atouts précieux à communiquer.</td>
+      </tr>
+      <tr>
+        <td>Contenu Éducatif "Sauvegardable"</td>
+        <td>Les vidéos qui enseignent quelque chose ont des taux de partage et de sauvegarde élevés.</td>
+        <td>Créer des séries de conseils rapides avec les coachs pour se positionner comme autorité.</td>
+      </tr>
+      <tr>
+        <td>Audio en Tendance</td>
+        <td>L'algorithme Instagram priorise les Reels avec des audios viraux. Crucial pour la portée organique.</td>
+        <td>Surveiller chaque semaine les audios en vogue et les adapter au contexte de la salle.</td>
+      </tr>
+      <tr>
+        <td>Force &amp; Diversité d'Entraînement</td>
+        <td>La demande de musculation et de force est en hausse, mais le public veut de la variété.</td>
+        <td>BodyPump, Circuit Training et TRX sont parfaits pour communiquer cette tendance.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ===== SECTION 3: PILIERS ===== -->
+<div class="section-dark">
+  <div class="section-inner">
+    <span class="section-number">03 — Stratégie</span>
+    <h2 class="section-title section-title-white">Les 3 Piliers Stratégiques</h2>
+    <div class="divider-yellow"></div>
+    <p class="section-desc section-desc-white">
+      Toutes les idées créatives sont organisées autour de trois piliers complémentaires, chacun avec un objectif distinct et mesurable.
+    </p>
+    <div class="pillars-grid">
+      <div class="pillar-card">
+        <div class="pillar-num">01</div>
+        <div class="pillar-title">Humanisation &amp; Communauté</div>
+        <div class="pillar-desc">Transformer le profil d'un catalogue de services en vitrine de la communauté vibrante de NaturalForm. Mettre les visages, les histoires et l'énergie au centre.</div>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-num">02</div>
+        <div class="pillar-title">Éducation &amp; Valeur</div>
+        <div class="pillar-desc">Positionner NaturalForm comme une autorité en fitness et bien-être, en offrant des conseils pratiques que le public peut utiliser immédiatement.</div>
+      </div>
+      <div class="pillar-card">
+        <div class="pillar-num">03</div>
+        <div class="pillar-title">Tendances Virales</div>
+        <div class="pillar-desc">Augmenter massivement la portée du profil en utilisant les formats et tendances que l'algorithme Instagram favorise en 2026.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SECTION 4: IDÉES PILAR 1 ===== -->
+<div class="section-gray">
+  <div class="section-inner">
+    <span class="section-number">04 — Pilier 1</span>
+    <h2 class="section-title">Humanisation &amp; Communauté</h2>
+    <div class="divider-yellow"></div>
+    <p class="section-desc">
+      Ces idées placent les <strong>personnes</strong> — membres et coachs — au cœur du contenu. Ce sont les contenus qui créent le plus de fidélité et d'attachement à la marque.
+    </p>
+
+    <div class="ideas-grid">
+      <div class="idea-card">
+        <div class="idea-header">
+          <div class="idea-num">01</div>
+          <div class="idea-title">Série "Membre de la Semaine"</div>
+        </div>
+        <span class="idea-tag reel">Reel + Carrousel</span>
+        <p class="idea-desc">Chaque semaine, présenter un membre différent. Le Reel le montre s'entraîner dans son cours favori, avec une légende qui raconte brièvement son histoire : pourquoi il s'est inscrit, ce qui a changé dans sa vie. Crée une identification et une preuve sociale authentique.</p>
+      </div>
+
+      <div class="idea-card">
+        <div class="idea-header">
+          <div class="idea-num">02</div>
+          <div class="idea-title">"Coach en Lumière"</div>
+        </div>
+        <span class="idea-tag reel">Reel + Stories</span>
+        <p class="idea-desc">Un Reel "Une Journée avec le Coach [Prénom]", montrant depuis la préparation de la salle jusqu'à son propre entraînement. En Stories, une session "Posez vos questions au Coach". Humanise l'équipe et crée une relation de confiance avec le public.</p>
+      </div>
+
+      <div class="idea-card">
+        <div class="idea-header">
+          <div class="idea-num">03</div>
+          <div class="idea-title">L'Énergie des Cours Collectifs</div>
+        </div>
+        <span class="idea-tag reel">Reel</span>
+        <p class="idea-desc">Filmer les cours (BodyPump, RPM, BodyCombat) en mettant l'accent sur l'énergie collective : les sourires, l'effort partagé, les instructeurs qui motivent. Montrer la salle pleine crée un effet de preuve sociale et de FOMO. Une salle pleine est le meilleur argument de vente.</p>
+      </div>
+
+      <div class="idea-card">
+        <div class="idea-header">
+          <div class="idea-num">04</div>
+          <div class="idea-title">"Pourquoi j'aime cette salle" — Témoignages Vidéo</div>
+        </div>
+        <span class="idea-tag reel">Reel</span>
+        <p class="idea-desc">Demander à 3-4 membres de filmer une vidéo rapide (30 secondes) sur leur téléphone, répondant à : "Qu'est-ce que NaturalForm a de spécial pour toi?". Publier comme Reel avec un montage simple. Les témoignages vidéo sont bien plus impactants que les textes écrits.</p>
+      </div>
+
+      <div class="idea-card">
+        <div class="idea-header">
+          <div class="idea-num">05</div>
+          <div class="idea-title">Reel de Fin de Cours</div>
+        </div>
+        <span class="idea-tag viral">Viral</span>
+        <p class="idea-desc">Filmer les 30 dernières secondes d'un cours intense (BodyPump, Circuit Training), quand tout le monde est épuisé mais satisfait. Capturer les high-fives, les rires et le soulagement collectif. Ce contenu est extrêmement partageable car tout pratiquant s'identifie à ce moment.</p>
+      </div>
+
+      <div class="idea-card">
+        <div class="idea-header">
+          <div class="idea-num">06</div>
+          <div class="idea-title">"Bienvenue à NaturalForm" — Reel POV</div>
+        </div>
+        <span class="idea-tag reel">Reel POV</span>
+        <p class="idea-desc">"POV : C'est ton premier jour à NaturalForm." Montrer l'expérience d'un nouveau membre, depuis l'entrée dans la salle jusqu'à la fin du premier cours. Très efficace pour réduire la "gymtimidation" et attirer les personnes qui hésitent à s'inscrire.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SECTION 5: IDÉES PILAR 2 ===== -->
+<div class="section">
+  <span class="section-number">05 — Pilier 2</span>
+  <h2 class="section-title">Éducation &amp; Valeur</h2>
+  <div class="divider-yellow"></div>
+  <p class="section-desc">
+    Ces idées positionnent NaturalForm comme une <strong>autorité en fitness et bien-être</strong>. Le contenu éducatif est le plus sauvegardé et partagé — ce qui augmente la portée organique.
+  </p>
+
+  <div class="ideas-grid">
+    <div class="idea-card">
+      <div class="idea-header">
+        <div class="idea-num">07</div>
+        <div class="idea-title">Série "Erreur Fréquente / Bonne Forme"</div>
+      </div>
+      <span class="idea-tag carousel">Reel Court</span>
+      <p class="idea-desc">Un Reel de 15-20 secondes où un coach montre rapidement la mauvaise forme puis la bonne forme d'un exercice populaire (squat, planche, rowing). Utiliser du texte à l'écran. Ce format est très "sauvegardable" et augmente la portée organique.</p>
+    </div>
+
+    <div class="idea-card">
+      <div class="idea-header">
+        <div class="idea-num">08</div>
+        <div class="idea-title">Série "3 Conseils pour..."</div>
+      </div>
+      <span class="idea-tag carousel">Reel / Carrousel</span>
+      <p class="idea-desc">
+        Exemples adaptés au public français :<br>
+        • "3 étirements pour ceux qui travaillent assis"<br>
+        • "3 exercices pour renforcer le dos sans matériel"<br>
+        • "3 snacks pré-entraînement faciles et efficaces"<br>
+        • "3 raisons de commencer le Pilates après 40 ans"
+      </p>
+    </div>
+
+    <div class="idea-card">
+      <div class="idea-header">
+        <div class="idea-num">09</div>
+        <div class="idea-title">"Mythe ou Réalité ?" — Mythes du Fitness</div>
+      </div>
+      <span class="idea-tag viral">Viral</span>
+      <p class="idea-desc">Un coach réagit à un mythe populaire du fitness avec humour. Exemples : "Faire des abdos brûle la graisse du ventre ?" ou "Les femmes ne doivent pas soulever lourd ?". Le format est amusant, génère des partages et positionne les coachs comme experts de confiance.</p>
+    </div>
+
+    <div class="idea-card">
+      <div class="idea-header">
+        <div class="idea-num">10</div>
+        <div class="idea-title">Présentation de Chaque Cours</div>
+      </div>
+      <span class="idea-tag reel">Reel Série</span>
+      <p class="idea-desc">Pour chaque cours du planning (Pilates, Swiss Ball, TRX, Cardio Dance...), créer un Reel de 30-45 secondes qui explique : ce qu'est le cours, pour qui il est idéal, et ce à quoi s'attendre. Beaucoup de personnes ne s'inscrivent pas à de nouveaux cours car elles ne savent pas quoi attendre.</p>
+    </div>
+
+    <div class="idea-card">
+      <div class="idea-header">
+        <div class="idea-num">11</div>
+        <div class="idea-title">Série "Les Mills Explained"</div>
+      </div>
+      <span class="idea-tag reel">Reel Série</span>
+      <p class="idea-desc">Créer une série de Reels qui explique chaque programme Les Mills de façon énergique et visuelle. "C'est quoi le BodyPump ?", "C'est quoi le RPM ?", "C'est quoi le BodyBalance ?". Utiliser des clips des cours réels de NaturalForm pour rendre le contenu unique et authentique.</p>
+    </div>
+
+    <div class="idea-card">
+      <div class="idea-header">
+        <div class="idea-num">12</div>
+        <div class="idea-title">"Bien-Être au-delà de la Salle"</div>
+      </div>
+      <span class="idea-tag reel">Reel Relaxant</span>
+      <p class="idea-desc">Contenu sur les bénéfices de l'espace détente, du sauna et de la cabine infrarouge. Beaucoup de membres ne savent pas que ces services existent. Un Reel relaxant montrant ces espaces, avec une musique douce et du texte sur les bénéfices pour la récupération musculaire, attire un public différent.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SECTION 6: IDÉES PILAR 3 ===== -->
+<div class="section-dark">
+  <div class="section-inner">
+    <span class="section-number">06 — Pilier 3</span>
+    <h2 class="section-title section-title-white">Tendances Virales &amp; Formats en Vogue</h2>
+    <div class="divider-yellow"></div>
+    <p class="section-desc section-desc-white">
+      Ces idées utilisent les formats et tendances que l'algorithme Instagram favorise en 2026 pour <strong>augmenter massivement la portée</strong> du profil.
+    </p>
+
+    <div class="ideas-grid ideas-grid-dark">
+      <div class="idea-card">
+        <div class="idea-header">
+          <div class="idea-num">13</div>
+          <div class="idea-title">Transitions "Avant / Après"</div>
+        </div>
+        <span class="idea-tag reel">Reel Transition</span>
+        <p class="idea-desc">Pas seulement des membres. Peut être : "La salle avant le cours de BodyCombat vs. Après", montrant la transformation de l'espace et l'énergie. Ou un membre arrivant en tenue normale et, avec une transition créative, apparaissant en tenue de sport prêt à commencer.</p>
+      </div>
+
+      <div class="idea-card">
+        <div class="idea-header">
+          <div class="idea-num">14</div>
+          <div class="idea-title">Audios en Tendance — Stratégie</div>
+        </div>
+        <span class="idea-tag viral">Tendance Fév. 2026</span>
+        <p class="idea-desc">Adapter les sons du moment aux situations de la salle. En vogue en fév. 2026 : "DtMF" de Bad Bunny (montages d'entraînement et glow-ups), "Touch It" de Busta Rhymes (vidéos haute énergie), l'audio dramatique de "gelis.cafe" (coulisses comiques du quotidien de la salle).</p>
+      </div>
+
+      <div class="idea-card">
+        <div class="idea-header">
+          <div class="idea-num">15</div>
+          <div class="idea-title">Défis Hebdomadaires (Challenges)</div>
+        </div>
+        <span class="idea-tag viral">UGC Gratuit</span>
+        <p class="idea-desc">
+          • "Combien de pompes en 30 secondes ? Filmez-vous et taguez-nous !"<br>
+          • "Défi planche : 1 minute. Qui relève le défi ?"<br>
+          • "Partagez votre plus belle grimace de fin de séance !"<br>
+          Ces défis génèrent du contenu créé par les utilisateurs (UGC) — la forme la plus puissante et gratuite de marketing.
+        </p>
+      </div>
+
+      <div class="idea-card">
+        <div class="idea-header">
+          <div class="idea-num">16</div>
+          <div class="idea-title">Reel "Satisfying" — Organisation</div>
+        </div>
+        <span class="idea-tag viral">Viral</span>
+        <p class="idea-desc">Les vidéos "satisfaisantes" à regarder sont extrêmement virales. Exemples : un timelapse de la salle organisée avant un cours de Pilates, avec les tapis parfaitement alignés ; ou un gros plan des haltères du BodyPump remis en ordre. Fonctionne très bien avec des musiques douces ou ASMR.</p>
+      </div>
+
+      <div class="idea-card">
+        <div class="idea-header">
+          <div class="idea-num">17</div>
+          <div class="idea-title">Reel "Guess the Class"</div>
+        </div>
+        <span class="idea-tag reel">Engagement</span>
+        <p class="idea-desc">Montrer seulement 5 secondes d'un cours (sans révéler le nom) et demander en commentaires : "Quelle est cette activité ?". Génère de l'interaction dans les commentaires, ce que l'algorithme Instagram favorise énormément. Simple à produire, très efficace.</p>
+      </div>
+
+      <div class="idea-card">
+        <div class="idea-header">
+          <div class="idea-num">18</div>
+          <div class="idea-title">"Ce que personne ne te dit sur [Cours]"</div>
+        </div>
+        <span class="idea-tag viral">Format Viral 2026</span>
+        <p class="idea-desc">Un format de Reel très populaire en 2026. Exemples : "Ce que personne ne te dit sur le BodyPump", "Ce que personne ne te dit sur le Pilates". Le coach partage 3 faits surprenants ou contre-intuitifs sur le cours. Génère de la curiosité et des clics.</p>
+      </div>
+
+      <div class="idea-card">
+        <div class="idea-header">
+          <div class="idea-num">19</div>
+          <div class="idea-title">Timelapse de Cours Collectif</div>
+        </div>
+        <span class="idea-tag reel">Reel Visuel</span>
+        <p class="idea-desc">Un timelapse de 15-20 secondes d'un cours collectif complet, depuis la salle vide jusqu'à la fin du cours. Utiliser une musique énergique. Visuellement impactant et montre la progression et l'intensité du cours de façon très efficace.</p>
+      </div>
+
+      <div class="idea-card">
+        <div class="idea-header">
+          <div class="idea-num">20</div>
+          <div class="idea-title">Contenu Saisonnier &amp; Événements Locaux</div>
+        </div>
+        <span class="idea-tag stories">Local</span>
+        <p class="idea-desc">Profiter des événements locaux d'Horbourg-Wihr et d'Alsace, ainsi que des dates commémoratives françaises. Exemples : entraînement spécial pour la "Fête de la Musique" (21 juin), cours ouvert pour le "Jour du Sport" (septembre), ou une série de Reels de Nouvel An avec les objectifs fitness 2026.</p>
+      </div>
+
+      <div class="idea-card">
+        <div class="idea-header">
+          <div class="idea-num">21</div>
+          <div class="idea-title">Collaboration avec des Commerces Locaux</div>
+        </div>
+        <span class="idea-tag stories">Partenariat</span>
+        <p class="idea-desc">Créer des Reels en partenariat avec des commerces complémentaires de la région : une nutritionniste locale, une boutique de produits naturels, un kinésithérapeute. Ce type de collaboration augmente la portée vers de nouveaux publics et renforce le positionnement bien-être holistique.</p>
+      </div>
+
+      <div class="idea-card">
+        <div class="idea-header">
+          <div class="idea-num">22</div>
+          <div class="idea-title">"Phonk" &amp; Edits d'Entraînement</div>
+        </div>
+        <span class="idea-tag viral">Tendance Jeune</span>
+        <p class="idea-desc">Le style "gym edit" avec des musiques phonk (beats rapides et intenses) est l'une des tendances les plus fortes sur TikTok et Instagram en 2026. Créer des edits d'entraînement avec ce style — coupes rapides, effets au ralenti sur les moments d'effort maximum — peut attirer un public plus jeune.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SECTION 7: PAR COURS ===== -->
+<div class="section">
+  <span class="section-number">07 — Idées par Cours</span>
+  <h2 class="section-title">Contenu Spécifique pour Chaque Activité</h2>
+  <div class="divider-yellow"></div>
+  <p class="section-desc">
+    Le planning de NaturalForm est très diversifié, avec des publics différents pour chaque cours. Voici des idées de Reels ciblées, adaptées au public français de chaque activité.
+  </p>
+
+  <table class="class-table">
+    <thead>
+      <tr>
+        <th>Cours</th>
+        <th>Idée de Reel</th>
+        <th>Public Cible</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>BodyPump / BodyPump Heavy</td>
+        <td>"Pourquoi BodyPump est le meilleur cours pour débuter en musculation" — démonstration accessible et rassurante</td>
+        <td>Femmes 25-45 ans qui veulent commencer la musculation</td>
+      </tr>
+      <tr>
+        <td>RPM (Spinning)</td>
+        <td>Reel POV de la salle sombre avec lumières et musique, montrant l'énergie du cours — effet immersif</td>
+        <td>Jeunes adultes 20-35 ans, amateurs de sport intense</td>
+      </tr>
+      <tr>
+        <td>BodyBalance</td>
+        <td>"5 minutes de BodyBalance pour commencer la journée" — un coach montre une séquence relaxante le matin</td>
+        <td>Adultes 35-55 ans cherchant équilibre et bien-être</td>
+      </tr>
+      <tr>
+        <td>Pilates</td>
+        <td>"Pilates : pas que pour les femmes" — un coach masculin fait du Pilates et explique les bénéfices pour les athlètes</td>
+        <td>Hommes qui n'ont jamais essayé le Pilates</td>
+      </tr>
+      <tr>
+        <td>Boxing</td>
+        <td>Reel haute énergie avec des coups au ralenti, utilisant un audio phonk ou hip-hop — très cinématographique</td>
+        <td>Jeunes 18-35 ans qui veulent décharger leur énergie</td>
+      </tr>
+      <tr>
+        <td>TRX</td>
+        <td>"3 exercices TRX qui vont changer ton entraînement" — démonstration rapide et efficace avec un coach</td>
+        <td>Public fitness avancé, 25-40 ans</td>
+      </tr>
+      <tr>
+        <td>Cardio Dance</td>
+        <td>Reel amusant avec la chorégraphie du cours, montrant les sourires et le plaisir — énergie contagieuse</td>
+        <td>Femmes 30-50 ans qui veulent s'entraîner de façon ludique</td>
+      </tr>
+      <tr>
+        <td>Stretching / Flexibilité</td>
+        <td>"Avant / Après : flexibilité en 4 semaines de Stretching" — progression visible d'un membre réel</td>
+        <td>Adultes 40+ souffrant de tensions musculaires</td>
+      </tr>
+      <tr>
+        <td>Swiss Ball</td>
+        <td>"C'est quoi le Swiss Ball et pourquoi tout le monde devrait l'essayer" — présentation accessible et fun</td>
+        <td>Débutants, public de rééducation et bien-être</td>
+      </tr>
+      <tr>
+        <td>Circuit Training</td>
+        <td>Timelapse d'une séance complète de Circuit Training montrant l'intensité et la variété des exercices</td>
+        <td>Adultes 25-45 ans voulant un entraînement complet et efficace</td>
+      </tr>
+      <tr>
+        <td>Flow Motion</td>
+        <td>Reel "relaxant" avec musique douce, montrant les mouvements fluides — esthétique et apaisant</td>
+        <td>Public cherchant des alternatives au yoga et Pilates</td>
+      </tr>
+      <tr>
+        <td>Extrême Abdos / CAF</td>
+        <td>"Défi : tu arrives à finir cette séquence d'abdominaux ?" — challenge interactif en Stories et Reels</td>
+        <td>Jeunes 18-35 ans qui aiment les défis</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ===== SECTION 8: AUDIOS ===== -->
+<div class="section-gray">
+  <div class="section-inner">
+    <span class="section-number">08 — Audios en Tendance</span>
+    <h2 class="section-title">Sons Viraux à Utiliser Maintenant</h2>
+    <div class="divider-yellow"></div>
+    <p class="section-desc">
+      L'algorithme Instagram priorise les Reels utilisant des audios viraux. Voici les sons les plus en vogue en <strong>février–mars 2026</strong> et comment les adapter au contexte fitness.
+    </p>
+
+    <div class="audio-grid">
+      <div class="audio-card">
+        <div class="audio-icon">🎵</div>
+        <div class="audio-info">
+          <h4>DtMF — Bad Bunny</h4>
+          <p>Parfait pour les montages d'entraînement, "glow-ups" et contenu de transformation. Très polyvalent et en tête des tendances.</p>
+        </div>
+      </div>
+      <div class="audio-card">
+        <div class="audio-icon">🎵</div>
+        <div class="audio-info">
+          <h4>Touch It — Busta Rhymes</h4>
+          <p>Idéal pour les vidéos d'entraînement haute énergie et les edits de cours collectifs. L'énergie frappe fort en 2026.</p>
+        </div>
+      </div>
+      <div class="audio-card">
+        <div class="audio-icon">🎵</div>
+        <div class="audio-info">
+          <h4>TEMPERATURE × SWEET DREAMS (Altégo Mix)</h4>
+          <p>Parfait pour les contenus qui ont besoin d'énergie sans être frénétiques. Idéal pour les cours de BodyBalance ou Pilates.</p>
+        </div>
+      </div>
+      <div class="audio-card">
+        <div class="audio-icon">🎵</div>
+        <div class="audio-info">
+          <h4>Audio dramatique — @gelis.cafe</h4>
+          <p>Son cinématographique et dramatique. Parfait pour les coulisses comiques du quotidien de la salle — très partageable.</p>
+        </div>
+      </div>
+      <div class="audio-card">
+        <div class="audio-icon">🎵</div>
+        <div class="audio-info">
+          <h4>Fortnight — Taylor Swift ft. Post Malone</h4>
+          <p>Utiliser le lyric "All my mornings are Mondays" comme overlay de texte pour des Reels relatables sur la motivation du lundi matin.</p>
+        </div>
+      </div>
+      <div class="audio-card">
+        <div class="audio-icon">🎵</div>
+        <div class="audio-info">
+          <h4>Musiques Phonk (Gym Edits)</h4>
+          <p>Beats rapides et intenses, tendance forte sur TikTok et Instagram en 2026. Parfaits pour les edits de Boxing, Circuit Training et BodyCombat.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SECTION 9: FRÉQUENCE ===== -->
+<div class="section-dark">
+  <div class="section-inner">
+    <span class="section-number">09 — Calendrier</span>
+    <h2 class="section-title section-title-white">Stratégie de Publication Recommandée</h2>
+    <div class="divider-yellow"></div>
+    <p class="section-desc section-desc-white">
+      La consistance est plus importante que la perfection. Une publication régulière et de qualité raisonnable surpasse toujours une publication sporadique et parfaite.
+    </p>
+
+    <div class="freq-grid">
+      <div class="freq-card">
+        <div class="freq-format">Reels</div>
+        <span class="freq-num">3–4</span>
+        <div class="freq-period">par semaine</div>
+        <div class="freq-goal">Portée et nouveaux abonnés</div>
+      </div>
+      <div class="freq-card">
+        <div class="freq-format">Carrousels</div>
+        <span class="freq-num">1–2</span>
+        <div class="freq-period">par semaine</div>
+        <div class="freq-goal">Engagement et sauvegardes</div>
+      </div>
+      <div class="freq-card">
+        <div class="freq-format">Posts Statiques</div>
+        <span class="freq-num">1</span>
+        <div class="freq-period">par semaine (max)</div>
+        <div class="freq-goal">Annonces et infos pratiques</div>
+      </div>
+      <div class="freq-card">
+        <div class="freq-format">Stories</div>
+        <span class="freq-num">∞</span>
+        <div class="freq-period">quotidiennement</div>
+        <div class="freq-goal">Communauté et interaction</div>
+      </div>
+      <div class="freq-card">
+        <div class="freq-format">Lives</div>
+        <span class="freq-num">1</span>
+        <div class="freq-period">par mois</div>
+        <div class="freq-goal">Autorité et connexion profonde</div>
+      </div>
+    </div>
+
+    <div class="insight-box">
+      <div class="insight-icon">📱</div>
+      <div>
+        <h3>Routine Stories Quotidienne</h3>
+        <p>Lundi–Vendredi : "Conseil du Jour" par un coach. Le week-end : coulisses des cours du samedi et dimanche. Sondages hebdomadaires ("Quel est ton cours préféré ?"), questions ouvertes et partages de résultats de membres. Les Stories maintiennent le profil actif même les jours sans Reels.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SECTION 10: PLAN 4 SEMAINES ===== -->
+<div class="section">
+  <span class="section-number">10 — Plan d'Action</span>
+  <h2 class="section-title">Plan de Lancement en 4 Semaines</h2>
+  <div class="divider-yellow"></div>
+  <p class="section-desc">
+    Un plan concret et progressif pour transformer la stratégie Instagram de NaturalForm en 30 jours, sans nécessiter de gros investissements en production.
+  </p>
+
+  <div class="week-grid">
+    <div class="week-card">
+      <div class="week-header">
+        <h4>Semaine 1</h4>
+        <span>Fondation</span>
+      </div>
+      <div class="week-body">
+        <ul>
+          <li>Définir les coachs qui seront les visages du compte</li>
+          <li>Créer un calendrier de contenu pour 30 jours</li>
+          <li>Identifier les membres les plus enthousiastes pour des témoignages</li>
+          <li>Installer l'application CapCut ou InShot pour le montage</li>
+          <li>Commencer à surveiller les audios en tendance</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="week-card">
+      <div class="week-header">
+        <h4>Semaine 2</h4>
+        <span>Premiers Contenus</span>
+      </div>
+      <div class="week-body">
+        <ul>
+          <li>Filmer le premier Reel "Tour de la salle"</li>
+          <li>Reel d'énergie d'un cours collectif (BodyPump ou RPM)</li>
+          <li>Premier "Conseil du Coach" — erreur fréquente</li>
+          <li>Reel POV "Premier jour à NaturalForm"</li>
+          <li>Lancer les Stories quotidiennes</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="week-card">
+      <div class="week-header">
+        <h4>Semaine 3</h4>
+        <span>Lancement &amp; Interaction</span>
+      </div>
+      <div class="week-body">
+        <ul>
+          <li>Publier les Reels avec audios en tendance</li>
+          <li>Lancer le premier défi hebdomadaire en Stories</li>
+          <li>Commencer la série "Coach en Lumière"</li>
+          <li>Premier témoignage vidéo d'un membre</li>
+          <li>Reel "Guess the Class" pour générer des commentaires</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="week-card">
+      <div class="week-header">
+        <h4>Semaine 4</h4>
+        <span>Analyse &amp; Ajustement</span>
+      </div>
+      <div class="week-body">
+        <ul>
+          <li>Analyser les métriques : vues, portée, sauvegardes, partages</li>
+          <li>Identifier les formats qui ont le mieux fonctionné</li>
+          <li>Ajuster le plan pour le mois suivant</li>
+          <li>Lancer la série "Membre de la Semaine"</li>
+          <li>Planifier le premier Live mensuel</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== CONCLUSION ===== -->
+<div class="section-yellow">
+  <div class="section-inner">
+    <div class="conclusion-box">
+      <h2>NaturalForm a tous les ingrédients.<br><span>Il ne manque que la stratégie.</span></h2>
+      <p>
+        Des installations de qualité, une équipe de coachs dédiée, une offre de cours diversifiée et un public local fidèle. Ce qui manque, c'est une stratégie de contenu consistante qui place les <strong>personnes</strong> — membres et coachs — au centre de la communication. Le Reel des travaux avec 5.411 vues le prouve : l'authenticité et l'humanité surpassent toujours le contenu promotionnel. Cette stratégie ne nécessite pas de grands investissements en production — seulement de la consistance, de la créativité et le courage de montrer la réalité de la salle telle qu'elle est : énergique, accueillante et transformatrice.
+      </p>
+      <div class="conclusion-tag">@naturalformfitness · Votre allié sport et bien-être</div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<div class="footer">
+  <div class="footer-brand">Natural<span>Form'</span> Fitness</div>
+  <div class="footer-info">
+    Rapport élaboré par Manus AI · Mars 2026<br>
+    Basé sur l'analyse du profil @naturalformfitness et les tendances fitness 2026<br>
+    Sources : Les Mills Global Fitness Report, Buffer, Clubfit Software, Trainerize
+  </div>
+</div>
+
+<!-- ===== REFS ===== -->
+<div class="refs-section">
+  <div class="refs-title">Sources &amp; Références</div>
+  <ul class="refs-list">
+    <li>[1] Les Mills. (2026). <em>7 key trends shaping fitness in 2026</em>. <a href="https://www.lesmills.com/clubs-and-facilities/research-insights/fitness-trends/7-key-trends-shaping-fitness-in-2026/" target="_blank">lesmills.com</a></li>
+    <li>[2] TF1 Info. (2026, 15 fév.). <em>Comment les salles de sport se livrent une bataille féroce</em>. <a href="https://www.tf1info.fr/economie/on-veut-toujours-etre-les-premiers-a-creer-de-tendances-la-bataille-sans-merci-des-chaines-de-salles-de-sports-2424780.html" target="_blank">tf1info.fr</a></li>
+    <li>[3] Clubfit Software. <em>Viral Social Media Post Ideas for Gyms to Boost Engagement</em>. <a href="https://www.clubfitsoftware.com.au/viral-social-media-post-ideas-for-gyms-to-boost-engagement/" target="_blank">clubfitsoftware.com.au</a></li>
+    <li>[4] Trainerize. (2025, 29 déc.). <em>25 Fitness Content Ideas for 2026</em>. <a href="https://www.trainerize.com/blog/fitness-content-ideas/" target="_blank">trainerize.com</a></li>
+    <li>[5] Les Mills. (2026). <em>Infographic: The 2026 member mindset guide</em>. <a href="https://www.lesmills.com/clubs-and-facilities/research-insights/fitness-trends/infographic-the-2026-member-mindset-guide/" target="_blank">lesmills.com</a></li>
+    <li>[6] Buffer. (2026, 9 fév.). <em>13 Trending Sounds on Instagram in February 2026</em>. <a href="https://buffer.com/resources/trending-audio-instagram/" target="_blank">buffer.com</a></li>
+  </ul>
+</div>
+
+</body>
+</html>
